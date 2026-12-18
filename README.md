@@ -1,5 +1,11 @@
 # Emberfall Duel
 
+[![make.fun bounty](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
+[![rank](https://make.fun/badge/best-card-game-20261218-0000/Mitselwixel/lane-duel-card-game/rank.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
+[![reward](https://make.fun/badge/best-card-game-20261218-0000/Mitselwixel/lane-duel-card-game/reward.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
+
+Built for the [make.fun "Make the best card game" bounty](https://make.fun/bounty/best-card-game-20261218-0000).
+
 A three-lane card duel for desktop browsers. You are the Ember Knight;
 across the table sits the Ashen Rival. Command the four elements — Ember,
 Tide, Grove and Storm — hold your lanes, break theirs, and reduce the Rival
